@@ -1,0 +1,6 @@
+/STep_1/build/
+/STep_1/cmake-build-*/
+/STep_1/.idea/
+/Test_Smart/.pio/
+/Test_Smart/.vscode/
+/Test_Smart/include/config.h

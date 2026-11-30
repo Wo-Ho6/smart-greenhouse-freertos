@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/20.
-//
-
 #include "key.h"
 #include "cmsis_os2.h"
 

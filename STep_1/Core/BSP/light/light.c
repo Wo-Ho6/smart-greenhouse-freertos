@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/20.
-//
-
 #include "light.h"
 
 #define COMMAND_MODE  0x10

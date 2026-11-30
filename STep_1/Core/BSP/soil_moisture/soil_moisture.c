@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/20.
-//
-
 #include "soil_moisture.h"
 #include "adc.h"
 

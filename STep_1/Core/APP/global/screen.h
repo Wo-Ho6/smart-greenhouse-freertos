@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/24.
-//
-
 #ifndef SMARTSTATE_SCREEN_H
 #define SMARTSTATE_SCREEN_H
 

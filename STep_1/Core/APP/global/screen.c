@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/24.
-//
-
 #include "screen.h"
 
 // 全局变量定义

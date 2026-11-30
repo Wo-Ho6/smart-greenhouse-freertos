@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/20.
-//
-
 #ifndef SMARTFARM_FARM_STATE_H
 #define SMARTFARM_FARM_STATE_H
 

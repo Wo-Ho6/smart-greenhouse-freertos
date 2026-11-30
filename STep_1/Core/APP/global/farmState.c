@@ -1,7 +1,3 @@
-//
-// Created by keysk on 2025/11/20.
-//
-
 #include "farmState.h"
 
 // 全局变量定义
